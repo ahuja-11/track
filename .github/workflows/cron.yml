@@ -16,5 +16,5 @@ jobs:
           curl -X POST \
           https://zzppfyfosbegoazrkuqj.supabase.co/functions/v1/check-new-programs \
           -H "Content-Type: application/json" \
-          -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inp6cHBmeWZvc2JlZ29henJrdXFqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Njk5NTA5NDYsImV4cCI6MjA4NTUyNjk0Nn0.jBTSMdtlW3A8X6SpspsesvvFucU_PiZW9toSFq21YJI" \
+          -H "Authorization: Bearer sb_publishable_dN_V6tTDZtLrb1OBEd7btA_qGH1X692" \
           -d '{}'
